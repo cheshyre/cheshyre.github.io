@@ -19,10 +19,24 @@ author:
 
 # Name, position, email, INSPIRE, ORCID, and Google Scholar come from _data/profile.json.
 # Not in the CV data: the photo (assets/img/, square, at least 352 x 352 px) and GitHub.
-# Leave a value empty ("") to hide it.
-photo: /assets/img/portrait.jpg
+# Leave a value empty ("") to hide it. The photo is also every page's preview image (see
+# "defaults" below); "&photo" names the value so the defaults can reuse it.
+photo: &photo /assets/img/portrait.jpg
 links:
   github: https://github.com/cheshyre
+
+# Values every page gets unless its front matter sets them. "image" is the preview image that
+# jekyll-seo-tag writes into og:image, twitter:image, and the structured data, which Google uses
+# to pick the thumbnail in search results; it is the photo above (*photo). "twitter: card:
+# summary" shows it as a small square on X instead of cropping it to a wide banner. If you hide
+# the photo, delete the "image" line too.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: *photo
+      twitter:
+        card: summary
 
 # The statement under your name on the home page (not in the CV data). If empty (""), the home
 # page shows the first two sentences of the research summary (_data/derived.json) instead.
