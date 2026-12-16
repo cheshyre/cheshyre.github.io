@@ -1,5 +1,14 @@
 [
   {
+    "title": "High-performance computing of atomic nuclei with NuLattice",
+    "authors": ["V. Booshan", "M. Heinz", "T. Papenbrock"],
+    "year": 2026,
+    "arxiv": "2612.23875",
+    "type": "article",
+    "selected": false,
+    "inspire": 3243125
+  },
+  {
     "title": "Beta decay of potassium-54 reveals the role of two-body currents in neutron-rich nuclei",
     "authors": ["Z. Y. Xu", "R. K. Grzywacz", "M. Heinz", "T. Papenbrock", "W.-J. Ong", "J. Allmond", "B. C. Rasco", "K. P. Rykaczewski", "H. Schatz", "B. M. Sherrill", "O. Tarasov", "P. Gysbers", "G. Hagen", "P. Navrátil", "S. Ajayi", "H. Arora", "A. D. Ayangeakaa", "H. Berg", "J. Berkman", "D. Bleuel", "K. Bosmpotinis", "N. Braukman", "M. P. Carpenter", "G. Cerizza", "A. Chester", "J. Christie", "I. Cox", "H. L. Crawford", "B. P. Crider", "J. Davis", "A. Doetsch", "J. Garcia-Duarte", "A. Estrade", "A. Fijalkowska", "C. Frantzis", "K. Fukushima", "T. Gaballah", "T. Gray", "E. Good", "K. Haak", "S. Hanai", "J. T. Harke", "C. Harris", "A. Hartley", "M. Hausmann", "K. Hermansen", "D. Hoff", "D. Hoskins", "J. Huffman", "R. Jain", "M. Karny", "T. King", "N. Kitamura", "K. Kolos", "E. Kwan", "S. N. Liddick", "B. Longfellow", "R. S. Lubna", "S. M. Lyons", "M. Madurga", "M. Mogannam", "S. Neupane", "T. H. Ogunbeku", "G. Owens-Fryar", "J. Palomino", "M. Portillo", "M. M. Rajabali", "A. L. Richard", "I. Richardson", "E. Ronning", "G. Rose", "T. Ruland", "N. D. Scielzo", "D. P. Scriven", "D. Seweryniak", "K. Siegl", "M. Smith", "A. Spyrou", "M. Stepaniuk", "A. Sweet", "V. Tripathi", "A. Tsantiri", "S. Uthayakumaar", "W. Walters", "S. Watters", "M. Wolinska-Cichocka", "R. Yokoyama"],
     "year": 2026,
